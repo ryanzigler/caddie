@@ -245,7 +245,7 @@ or `/caddie-automate-me` in OpenCode.
 
 - [`executing-plans`](skills/executing-plans/SKILL.md): implements a plan, records progress, reviews the changes, and verifies the result.
 - [`subagent-driven-development`](skills/subagent-driven-development/SKILL.md): coordinates fresh implementers, task reviews, durable progress, and a final integration review.
-- [`finishing-a-development-branch`](skills/finishing-a-development-branch/SKILL.md): carries out authorized integration or leaves a verified handoff, preserving host-managed workspaces.
+- [`finishing-a-development-branch`](skills/finishing-a-development-branch/SKILL.md): commits and opens a PR from a feature branch, commits and asks before pushing on the default branch, and leaves cleanup to an explicit request.
 - [`tdd`](skills/tdd/SKILL.md): tests behavior through public interfaces, one red-green-refactor slice at a time.
 - [`code-review`](skills/code-review/SKILL.md): checks correctness and requirement coverage with an independent reviewer.
 - [`verification-before-completion`](skills/verification-before-completion/SKILL.md): matches completion claims to current evidence.
