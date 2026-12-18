@@ -94,9 +94,9 @@ starting a fresh session or refreshing discovery. OpenCode uses `@<handle>-mode`
 for a personal skill, or `/<handle>-mode` when an optional command was created. Ask for feedback on accuracy and
 missing conventions; iterate in place. Where available, try a realistic task in a
 fresh session and ask whether its behavior matches the user's intent. A loader check
-only proves discovery. Finish with the files ready for review; commit or open a PR
-only when requested, using
-[finishing-a-development-branch](../finishing-a-development-branch/SKILL.md).
+only proves discovery. Once the user accepts the draft, finish a project-scoped mode
+with [finishing-a-development-branch](../finishing-a-development-branch/SKILL.md);
+a personal-scope mode outside a repository ends with its path.
 
 For a task-specific skill or one narrow workflow, use the host's skill-authoring
 workflow rather than turning it into a personal mode.
