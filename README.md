@@ -248,6 +248,7 @@ or `/caddie-automate-me` in OpenCode.
 - [`finishing-a-development-branch`](skills/finishing-a-development-branch/SKILL.md): commits and opens a PR from a feature branch, commits and asks before pushing on the default branch, and leaves cleanup to an explicit request.
 - [`tdd`](skills/tdd/SKILL.md): tests behavior through public interfaces, one red-green-refactor slice at a time.
 - [`code-review`](skills/code-review/SKILL.md): checks correctness and requirement coverage with an independent reviewer.
+- [`adversarial-review`](skills/adversarial-review/SKILL.md): has the other vendor's model try to break your change, Claude for Codex work and Codex for Claude work, through T3 Code's `delegate_task` in the same checkout. Without T3 Code, Claude Code opened on a Codex worktree runs the review itself and hands back findings to paste into the Codex thread. You invoke it; it never fires on its own. The review brief is adapted from the adversarial-review prompt in [openai/codex-plugin-cc](https://github.com/openai/codex-plugin-cc).
 - [`verification-before-completion`](skills/verification-before-completion/SKILL.md): matches completion claims to current evidence.
 
 ### Working unattended
