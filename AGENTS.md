@@ -6,9 +6,9 @@ Codex, and OpenCode as one plugin. There is no application code and no build ste
 one, so edit it with the care given to code.
 
 This file is the single source of guidance for working on the repo in any host;
-`.claude/CLAUDE.md` imports it. That file lives under `.claude/`, not the root, because a
-root `CLAUDE.md` reads to the plugin validator like context meant to ship with the plugin. Keep shared rules here, and label anything host-specific with
-its host.
+`.claude/CLAUDE.md` imports it. That file lives under `.claude/`, not the root, because
+the plugin validator reads a root `CLAUDE.md` as context meant to ship with the plugin.
+Keep shared rules here, and label anything host-specific with its host.
 
 ## Layout
 
