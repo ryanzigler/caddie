@@ -10,8 +10,9 @@
   "keywords": ["skills", "engineering", "workflows"],
   "license": "MIT",
   "name": "caddie",
+  "privacyPolicyUrl": "https://github.com/ryanzigler/caddie/blob/main/PRIVACY.md",
   "repository": "https://github.com/ryanzigler/caddie",
   "skills": ["./claude-skills/"],
   "types": "./types/index.d.ts",
-  "version": "0.18.0"
+  "version": "0.19.0"
 }

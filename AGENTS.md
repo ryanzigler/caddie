@@ -6,8 +6,9 @@ Codex, and OpenCode as one plugin. There is no application code and no build ste
 one, so edit it with the care given to code.
 
 This file is the single source of guidance for working on the repo in any host;
-`CLAUDE.md` imports it. Keep shared rules here, and label anything host-specific with
-its host.
+`.claude/CLAUDE.md` imports it. That file lives under `.claude/`, not the root, because
+the plugin validator reads a root `CLAUDE.md` as context meant to ship with the plugin.
+Keep shared rules here, and label anything host-specific with its host.
 
 ## Layout
 
@@ -132,11 +133,8 @@ transcript reading. The remaining checks need a host CLI:
 - **OpenCode discovery**: `python3 tests/smoke_opencode.py` packs and installs the
   working copy into an isolated server. `--invoke` also runs a skill against an available
   free model and needs network access; `--guards` adds real hook rejections.
-- **Claude manifests**: `claude plugin validate .` after editing anything in
-  `.claude-plugin/`. It always reports one warning, that the root `CLAUDE.md` is not
-  loaded as plugin context. That is correct, since the file is for working on the repo.
-  Any other warning is real. `--strict` turns the standing warning into a failure, so
-  read the output instead of relying on the exit code.
+- **Claude manifests**: `claude plugin validate --strict .` after editing anything in
+  `.claude-plugin/`. It should pass with no warnings; treat any warning as real.
 - **Claude mods**: `claude plugin test .` runs the `.tsx` mod tests.
 - **Release versions**: `claude plugin tag . --dry-run` checks that `plugin.json` and the
   marketplace entry agree. The plain form also creates the release tag, and it refuses

@@ -18,6 +18,7 @@
     "displayName": "Caddie",
     "logo": "./assets/caddie-mark.png",
     "logoDark": "./assets/caddie-mark-dark.png",
+    "privacyPolicyURL": "https://github.com/ryanzigler/caddie/blob/main/PRIVACY.md",
     "longDescription": "Debug bugs, investigate code, review changes, and recover working context with Caddie's shared engineering workflows.",
     "shortDescription": "Personal engineering skills and workflows",
     "websiteURL": "https://github.com/ryanzigler/caddie"
@@ -28,5 +29,5 @@
   "name": "caddie",
   "repository": "https://github.com/ryanzigler/caddie",
   "skills": "./skills/",
-  "version": "0.18.0"
+  "version": "0.19.0"
 }
